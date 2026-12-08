@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block contenu %}
+
+<h2>Retirer : {{ c.nom }}</h2>
+<p>En stock : <strong>{{ c.quantite }}</strong></p>
+
+<form method="post" class="formulaire">
+    <label>Quantité à retirer
+        <input type="number" name="quantite" min="1" max="{{ c.quantite }}" value="1" required>
+    </label>
+
+    <button type="submit">Retirer du stock</button>
+    <a href="{{ url_for('accueil') }}">Annuler</a>
+</form>
+
+{% endblock %}

@@ -1,0 +1,92 @@
+[
+    {
+        "id": 2,
+        "nom": "Résistance 1 kohm",
+        "categorie": "Électronique",
+        "quantite": 20
+    },
+    {
+        "id": 3,
+        "nom": "Condensateur 100 µF",
+        "categorie": "Électronique",
+        "quantite": 25
+    },
+    {
+        "id": 4,
+        "nom": "LED rouge",
+        "categorie": "Électronique",
+        "quantite": 60
+    },
+    {
+        "id": 5,
+        "nom": "LED verte",
+        "categorie": "Électronique",
+        "quantite": 3
+    },
+    {
+        "id": 6,
+        "nom": "Arduino Uno",
+        "categorie": "Électronique",
+        "quantite": 8
+    },
+    {
+        "id": 7,
+        "nom": "Plaque d'essai",
+        "categorie": "Électronique",
+        "quantite": 12
+    },
+    {
+        "id": 8,
+        "nom": "Fils de connexion",
+        "categorie": "Électronique",
+        "quantite": 100
+    },
+    {
+        "id": 9,
+        "nom": "Multimètre",
+        "categorie": "Mesure",
+        "quantite": 6
+    },
+    {
+        "id": 10,
+        "nom": "Pile 9 V",
+        "categorie": "Alimentation",
+        "quantite": 4
+    },
+    {
+        "id": 11,
+        "nom": "Bécher 250 mL",
+        "categorie": "Verrerie",
+        "quantite": 20
+    },
+    {
+        "id": 12,
+        "nom": "Éprouvette graduée",
+        "categorie": "Verrerie",
+        "quantite": 15
+    },
+    {
+        "id": 13,
+        "nom": "Erlenmeyer 100 mL",
+        "categorie": "Verrerie",
+        "quantite": 2
+    },
+    {
+        "id": 14,
+        "nom": "Pipette Pasteur",
+        "categorie": "Verrerie",
+        "quantite": 200
+    },
+    {
+        "id": 15,
+        "nom": "Acide chlorhydrique",
+        "categorie": "Chimie",
+        "quantite": 5
+    },
+    {
+        "id": 16,
+        "nom": "Lunettes de protection",
+        "categorie": "Sécurité",
+        "quantite": 30
+    }
+]

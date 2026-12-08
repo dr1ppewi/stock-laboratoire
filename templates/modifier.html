@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block contenu %}
+
+<h2>Modifier : {{ c.nom }}</h2>
+
+<form method="post" class="formulaire">
+    <label>Nom
+        <input type="text" name="nom" value="{{ c.nom }}" required>
+    </label>
+
+    <label>Catégorie
+        <input type="text" name="categorie" value="{{ c.categorie }}" required>
+    </label>
+
+    <label>Quantité
+        <input type="number" name="quantite" min="1" value="{{ c.quantite }}" required>
+    </label>
+
+    <button type="submit">Enregistrer les modifications</button>
+    <a href="{{ url_for('accueil') }}">Annuler</a>
+</form>
+
+{% endblock %}

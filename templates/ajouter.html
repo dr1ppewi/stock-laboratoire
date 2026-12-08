@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block contenu %}
+
+<h2>Ajouter un composant</h2>
+
+<!-- method="post" : les donnees sont envoyees a la route /ajouter -->
+<form method="post" class="formulaire">
+    <label>Nom
+        <input type="text" name="nom" required>
+    </label>
+
+    <label>Catégorie
+        <input type="text" name="categorie" placeholder="Électronique, Verrerie, Chimie..." required>
+    </label>
+
+    <label>Quantité
+        <input type="number" name="quantite" min="1" value="1" required>
+    </label>
+
+    <button type="submit">Ajouter au stock</button>
+</form>
+
+{% endblock %}

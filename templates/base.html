@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Stock du laboratoire</title>
+    <!-- Le CSS est dans static/style.css -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <!-- MENU : present sur toutes les pages -->
+    <header>
+        <h1>Stock du laboratoire</h1>
+        <nav>
+            <a href="{{ url_for('accueil') }}">Stock</a>
+            <a href="{{ url_for('ajouter') }}">Ajouter</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Messages (succes / erreur) envoyes par Flask avec flash() -->
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% for categorie, message in messages %}
+                <p class="message {{ categorie }}">{{ message }}</p>
+            {% endfor %}
+        {% endwith %}
+
+        <!-- Le contenu de chaque page vient ici -->
+        {% block contenu %}{% endblock %}
+    </main>
+
+</body>
+</html>

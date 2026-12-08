@@ -1,0 +1,85 @@
+/* ===== Variables de couleurs (faciles à modifier) ===== */
+:root {
+    --fond: #f4f7f6;
+    --texte: #1d2b2a;
+    --principal: #0f766e;    /* vert laboratoire */
+    --danger: #b91c1c;
+    --bordure: #cfdad8;
+}
+
+/* ===== Base ===== */
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: system-ui, Arial, sans-serif;
+    background: var(--fond);
+    color: var(--texte);
+}
+
+/* ===== Menu du haut ===== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 12px 24px;
+    background: var(--principal);
+    color: white;
+}
+header h1 { margin: 0; font-size: 1.3rem; }
+nav a {
+    color: white;
+    margin-left: 16px;
+    text-decoration: none;
+    font-weight: 600;
+}
+nav a:hover { text-decoration: underline; }
+
+/* ===== Contenu ===== */
+main { max-width: 800px; margin: 24px auto; padding: 0 16px; }
+
+/* ===== Messages ===== */
+.message { padding: 10px 14px; border-radius: 6px; }
+.message.ok     { background: #d1fae5; }
+.message.erreur { background: #fee2e2; color: var(--danger); }
+
+/* ===== Recherche ===== */
+.recherche { display: flex; gap: 8px; margin-bottom: 16px; }
+.recherche input { flex: 1; }
+
+/* ===== Champs et boutons ===== */
+input {
+    padding: 9px;
+    border: 1px solid var(--bordure);
+    border-radius: 6px;
+    font-size: 1rem;
+}
+button {
+    padding: 9px 16px;
+    background: var(--principal);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+button:hover { opacity: 0.9; }
+
+/* ===== Formulaires ===== */
+.formulaire { display: grid; gap: 14px; max-width: 360px; }
+.formulaire label { display: grid; gap: 4px; font-weight: 600; }
+
+/* ===== Tableau ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border: 1px solid var(--bordure);
+}
+th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--bordure); }
+th { background: #e6efed; }
+
+.faible { color: var(--danger); font-weight: 700; }   /* stock < 5 */
+.btn-retirer { color: var(--danger); text-decoration: none; font-weight: 600; }
+.vide { text-align: center; padding: 30px; }

@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block contenu %}
+
+<!-- Formulaire de recherche : envoie ?q=... a la page d'accueil -->
+<form method="get" class="recherche">
+    <input type="search" name="q" value="{{ q }}"
+           placeholder="Chercher un nom ou une catégorie">
+    <button type="submit">Rechercher</button>
+</form>
+
+{% if composants %}
+<table>
+    <thead>
+        <tr>
+            <th>Nom</th>
+            <th>Catégorie</th>
+            <th>Quantité</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        <!-- Boucle Jinja : une ligne par composant -->
+        {% for c in composants %}
+        <tr>
+            <td>{{ c.nom }}</td>
+            <td>{{ c.categorie }}</td>
+            <td class="{{ 'faible' if c.quantite < 5 else '' }}">{{ c.quantite }}</td>
+            <td>
+                <a href="{{ url_for('modifier', id_=c.id) }}">Modifier</a>
+                <a class="btn-retirer" href="{{ url_for('retirer', id_=c.id) }}">Retirer</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% else %}
+    <p class="vide">Aucun composant trouvé. <a href="{{ url_for('ajouter') }}">Ajouter un composant</a></p>
+{% endif %}
+
+{% endblock %}
